@@ -1,0 +1,73 @@
+/** Start global  */
+body{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/** End global  */
+/** Start Nav  */
+.navbar-brand img{
+    max-width: 120px;
+}
+/** End Nav  */
+/** Start header  */
+.hero-section{
+    
+    margin-top: 4rem;
+    background-image: url(../imags/effective-meeting-blog.jpg);
+    background-size:cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: relative;
+    height: 50vh;
+}
+.layer{
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    bottom: 0;
+    background-color: rgba(255, 153, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-items: center;
+    color: #f1dbc87c;
+}
+
+
+/** End header  */
+/** Start content  */
+.content img{
+    width: 40%;
+}
+.card{
+    background-color: #eba612;
+    box-shadow: 6px -6px 8px #fdcc6480 ;
+}
+.notre img{
+    width: 40%;
+}
+.vos img{
+    width: 40%;
+}
+.content::after{
+    position: absolute;
+    content: "";
+    bottom: -700px;
+    left: 165px;
+    width: 75%;
+    margin: auto;
+    height: 1px;
+    background-color: #eba612;
+}
+/** End content  */
+/** Start Carousel  */
+.title{
+    color: #eba612; 
+}
+.carousel-inner{
+    background-color: #eba612;
+}
+/** End Carousel  */
